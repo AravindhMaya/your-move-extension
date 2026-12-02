@@ -1,0 +1,7 @@
+{
+  "manifest_version": 3,
+  "name": "Time Killer (unofficial)",
+  "version": "0.3.2",
+  "description": "A tiny game in the reply box while you wait. Not made or endorsed by Anthropic.",
+  "content_scripts": [{ "matches": ["https://claude.ai/*"], "js": ["content.js"], "run_at": "document_idle" }]
+}
