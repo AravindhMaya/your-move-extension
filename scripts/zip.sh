@@ -1,1 +1,1 @@
-cd extension && rm -f ../time-killer.zip && zip -qr ../time-killer.zip . 
+cd extension && rm -f ../your-move.zip && zip -qr ../your-move.zip . 

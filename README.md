@@ -1,12 +1,12 @@
-# Time Killer (unofficial)
+# Your Move (unofficial)
 
 A tiny game inside the reply box on claude.ai while a response is being written.
 Not made or endorsed by Anthropic.
 
-![Time Killer preview](docs/preview.gif)
+![Your Move preview](docs/preview.gif)
 
 ## Install
-1. Download `time-killer.zip` from the [latest release](../../releases/latest) and unzip it somewhere you will keep it.
+1. Download `your-move.zip` from the [latest release](../../releases/latest) and unzip it somewhere you will keep it.
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and choose the unzipped folder.
 4. Reload your claude.ai tab.
@@ -29,7 +29,7 @@ settings in your browser.
 ```sh
 npm install
 npm test && npm run typecheck
-npm run zip   # builds extension/ and time-killer.zip
+npm run zip   # builds extension/ and your-move.zip
 ```
 Then load the `extension/` folder unpacked. If claude.ai changes its page, the selectors are at
 the top of `src/content.ts`.

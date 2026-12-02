@@ -1,4 +1,4 @@
-// Time Killer rules. No React, no DOM. y is height above the ground in px.
+// Your Move rules. No React, no DOM. y is height above the ground in px.
 export type Kind = "runner" | "glide";
 export type Thing = { type: "ghost" | "post" | "bar" | "zap" | "coin"; x: number; y: number; w: number; h: number };
 

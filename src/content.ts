@@ -41,7 +41,7 @@ let flashUntil = 0;
 let clock = 0;
 let last = 0;
 let host = document.createElement("div");
-host.id = "time-killer";
+host.id = "your-move";
 let root = host.attachShadow({ mode: "open" });
 root.innerHTML = `<style>
 :host{display:block;overflow:hidden;height:0;transition:height .55s cubic-bezier(.22,1,.36,1);font:12px system-ui,sans-serif;flex:none;width:100%}
@@ -67,7 +67,7 @@ button[aria-pressed=true]{background:rgba(128,128,128,.2)}
 <div class="top"><span id="hint"></span><span class="right"><span id="score" role="img"><span id="best"></span><i></i><span id="now"></span></span>
 <button class="icon" id="sound"></button>
 <button class="icon" id="close" aria-label="Close game" title="Close"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8"/></svg></button></span></div>
-<canvas aria-label="Time Killer game. Space plays, typing closes it." role="img"></canvas>
+<canvas aria-label="Your Move game. Space plays, typing closes it." role="img"></canvas>
 <div class="tabs"><div class="seg" role="group" aria-label="Game"><button data-kind="runner">Runner</button><button data-kind="glide">Glider</button></div></div>`;
 let canvas = root.querySelector("canvas")!;
 let hint = root.getElementById("hint")!;

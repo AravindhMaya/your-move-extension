@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Time Killer (unofficial)",
-  "version": "0.3.3",
+  "name": "Your Move (unofficial)",
+  "version": "0.4.0",
   "description": "A tiny game in the reply box while you wait. Not made or endorsed by Anthropic.",
   "content_scripts": [
     {
